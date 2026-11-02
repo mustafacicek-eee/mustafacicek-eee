@@ -2,8 +2,8 @@
 
 Electrical & Electronics Engineer (Boğaziçi University) · İstanbul
 
-I focus on Python, automation and applied AI. Since 2021 I have built Python tools that
-collect live market data through REST/WebSocket APIs and run rule-based automation.
+I focus on Python automation, data collection and backend development. Since 2021 I have built Python tools that
+collect live data through REST/WebSocket APIs and run rule-based automation.
 I also build small, privacy-respecting apps end to end and contribute to open-source projects.
 
 ### Selected open-source contributions
