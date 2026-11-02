@@ -25,7 +25,7 @@ I also build small, privacy-respecting apps end to end and contribute to open-so
 ### Projects
 - **[WakeLaunch](https://github.com/mustafacicek-eee/WakeLaunch)** (Kotlin · Android TV) —
   Opens a chosen app when an Android TV boots or wakes from standby. No internet permission. EN/TR UI.
-- **[Playlist Multiselect for YouTube](https://github.com/mustafacicek-eee/youtube-playlist-multiselect)** (JavaScript · Chrome MV3) —
+- **[Playlist Multiselect for YouTube](https://github.com/mustafacicek-eee/youtube-playlist-multiselect)** (JavaScript · Chrome MV3 · Firefox) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/playlist-multiselect-youtube/) —
   Bulk select, copy, move, sort and clean up YouTube playlists. No permissions, no data collection. EN/TR UI.
 - **[Pomodoro for macOS](https://github.com/mustafacicek-eee/pomodoro-macos)** (Swift · SwiftUI) —
   A lightweight Pomodoro timer for the menu bar. EN/TR UI.
