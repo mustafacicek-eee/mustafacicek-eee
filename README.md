@@ -35,7 +35,7 @@ I also build small, privacy-respecting apps end to end and contribute to open-so
   My customized build for Razer mice on macOS: Turkish UI, battery forecast, redesigned layout.
 
 ### Contact
-[LinkedIn](https://www.linkedin.com/in/mustafacicek-eee/)
+[LinkedIn](https://www.linkedin.com/in/mustafacicek-eee/) · [mustafacicek.dev](https://mustafacicek.dev)
 
 ---
 Elektrik-Elektronik Mühendisi · İstanbul. Gizliliğe saygılı küçük araçlar geliştiriyorum.
