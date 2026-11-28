@@ -1,18 +1,22 @@
 # Hi, I'm Mustafa Çiçek 🇹🇷
 
-Electrical & Electronics Engineer (Boğaziçi University) · İstanbul
+Electrical & Electronics Engineer (Boğaziçi University)
 
-I focus on Python automation, data collection and backend development. Since 2021 I have built Python tools that
+I build AI automation and integrations, Python tools and backend services. Since 2021 I have built Python tools that
 collect live data through REST/WebSocket APIs and run rule-based automation.
-I also build small, privacy-respecting apps end to end and contribute to open-source projects.
+I also build small, privacy-respecting apps for macOS, Android and the browser, and contribute to open-source projects.
+
+Open to AI engineering, AI automation and Python/backend roles: on-site, hybrid or remote.
 
 ### Selected open-source contributions
-- **[GitHub Spec Kit](https://github.com/github/spec-kit/pull/4835)** (Python) —
-  Bundle validation accepted non-ASCII digits in SemVer versions. Made the check ASCII-only
-  and added CLI regression tests.
+- **[EVerest](https://github.com/EVerest/EVerest/pull/3452)** (EV charging, OCPP) —
+  libocpp allowed SetVariableMonitoring requests to change hardwired monitors. Such requests are now rejected.
 - **[PyPSA](https://github.com/PyPSA/PyPSA/pull/2016)** (Python, power systems analysis) —
   Power flow on stochastic networks crashed with an unclear index error. `lpf()`, `pf()` and
   `lpf_contingency()` now fail fast with a clear message; added tests.
+- **[GitHub Spec Kit](https://github.com/github/spec-kit/pull/4835)** (Python) —
+  Bundle validation accepted non-ASCII digits in SemVer versions. Made the check ASCII-only
+  and added CLI regression tests.
 - **[OpenSnek](https://github.com/gh123man/OpenSnek/pull/127)** (Swift) —
   Fixed the Bluetooth battery percentage for the Razer Basilisk V3 X HyperSpeed
   (0–255 raw scale); added tests and verified on the device.
@@ -43,7 +47,4 @@ I also build small, privacy-respecting apps end to end and contribute to open-so
   Automatic cache cleaner for Android.
 
 ### Contact
-[LinkedIn](https://www.linkedin.com/in/mustafacicek-eee/) · [mustafacicek.dev](https://mustafacicek.dev)
-
----
-Elektrik-Elektronik Mühendisi · İstanbul. Gizliliğe saygılı küçük araçlar geliştiriyorum.
+[LinkedIn](https://www.linkedin.com/in/mustafacicek-eee/) · [mustafacicek.dev](https://mustafacicek.dev) · support@mustafacicek.dev
