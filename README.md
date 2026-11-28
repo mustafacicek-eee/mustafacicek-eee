@@ -47,4 +47,4 @@ Open to AI engineering, AI automation and Python/backend roles: on-site, hybrid 
   Automatic cache cleaner for Android.
 
 ### Contact
-[LinkedIn](https://www.linkedin.com/in/mustafacicek-eee/) · [mustafacicek.dev](https://mustafacicek.dev) · support@mustafacicek.dev
+[LinkedIn](https://www.linkedin.com/in/mustafacicek-eee/) · [mustafacicek.dev](https://mustafacicek.dev)
