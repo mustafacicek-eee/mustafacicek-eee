@@ -23,13 +23,13 @@ I also build small, privacy-respecting apps end to end and contribute to open-so
   a package update in [winget-pkgs](https://github.com/microsoft/winget-pkgs/pulls?q=is%3Apr+author%3Amustafacicek-eee+is%3Amerged).
 
 ### Projects
-- **[WakeLaunch](https://github.com/mustafacicek-eee/WakeLaunch)** (Kotlin · Android TV) —
+- **WakeLaunch** (Kotlin · Android TV) —
   Opens a chosen app when an Android TV boots or wakes from standby. No internet permission. EN/TR UI.
-- **[Playlist Multiselect for YouTube](https://github.com/mustafacicek-eee/youtube-playlist-multiselect)** (JavaScript · Chrome MV3 · Firefox) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/playlist-multiselect-youtube/) —
+- **[Playlist Multiselect for YouTube](https://github.com/mustafacicek-eee/youtube-playlist-multiselect)** (JavaScript · Chrome MV3 · Firefox) · [Chrome Web Store](https://chromewebstore.google.com/detail/playlist-multiselect-for/agfihjpibpbhipecedomcfcebeieonad) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/playlist-multiselect-youtube/) —
   Bulk select, copy, move, sort and clean up YouTube playlists. No permissions, no data collection. EN/TR UI.
-- **[Pomodoro for macOS](https://github.com/mustafacicek-eee/pomodoro-macos)** (Swift · SwiftUI) —
+- **Pomodoro for macOS** (Swift · SwiftUI) —
   A lightweight Pomodoro timer for the menu bar. EN/TR UI.
-- **[Weight Tracker for macOS](https://github.com/mustafacicek-eee/weight-tracker-macos)** (Swift · SwiftUI) —
+- **Weight Tracker for macOS** (Swift · SwiftUI) —
   A small, private weight log. EN/TR UI.
 - **[MouseTune](https://github.com/mustafacicek-eee/MouseTune)** (Swift · fork of OpenSnek) —
   My customized build for Razer mice on macOS: Turkish UI, battery forecast, redesigned layout.
