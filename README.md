@@ -1,12 +1,6 @@
 # Hi, I'm Mustafa Çiçek 🇹🇷
 
-Electrical & Electronics Engineer (Boğaziçi University)
-
-I build AI automation and integrations, Python tools and backend services. Since 2021 I have built Python tools that
-collect live data through REST/WebSocket APIs and run rule-based automation.
-I also build small, privacy-respecting apps for macOS, Android and the browser, and contribute to open-source projects.
-
-Open to AI engineering, AI automation and Python/backend roles: on-site, hybrid or remote.
+Electrical & Electronics Engineer from Boğaziçi University. I build Python tools, automation, backend services and apps. I also contribute to open-source projects, mostly with bug fixes.
 
 ### Selected open-source contributions
 - **[EVerest](https://github.com/EVerest/EVerest/pull/3452)** (EV charging, OCPP) —
