@@ -31,9 +31,9 @@ Open to AI engineering, AI automation and Python/backend roles: on-site, hybrid 
   Opens a chosen app when an Android TV boots or wakes from standby. No internet permission. EN/TR UI.
 - **[Playlist Multiselect for YouTube](https://github.com/mustafacicek-eee/youtube-playlist-multiselect)** (JavaScript · Chrome MV3 · Firefox) · [Chrome Web Store](https://chromewebstore.google.com/detail/playlist-multiselect-for/agfihjpibpbhipecedomcfcebeieonad) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/playlist-multiselect-youtube/) —
   Bulk select, copy, move, sort and clean up YouTube playlists. No permissions, no data collection. EN/TR UI.
-- **Pomodoro for macOS** (Swift · SwiftUI) —
+- **Pomodoro for macOS** (Swift · SwiftUI · soon on App Store) —
   A lightweight Pomodoro timer for the menu bar. EN/TR UI.
-- **Weight Tracker for macOS** (Swift · SwiftUI) —
+- **Weight Tracker** (macOS · Android · soon on App Store and Google Play) —
   A small, private weight log. EN/TR UI.
 - **[MouseTune](https://github.com/mustafacicek-eee/MouseTune)** (Swift · fork of OpenSnek) —
   My customized build for Razer mice on macOS: Turkish UI, battery forecast, redesigned layout.
